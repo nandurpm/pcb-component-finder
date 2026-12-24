@@ -39,7 +39,7 @@ MIT.
 
 ## Live Render Demo
 
-A responsive, synthetic/demo report is available at [https://pcb-component-finder.onrender.com](https://pcb-component-finder.onrender.com). The hosted view is read-only and preserves the repository's documented local-first boundaries.
+A responsive, synthetic/demo report is available at [https://pcb-component-finder.onrender.com](https://pcb-component-finder.onrender.com). The hosted view renders only the bundled synthetic manual annotations, with upload and annotation forms disabled. Real project images belong in the local workflow only. Local imports accept bounded PNG, JPEG, WebP, or GIF data URLs (up to 12 MiB input and 20 megapixels), plus the exact bundled synthetic SVG; arbitrary SVG and remote URLs are rejected. Project JSON is limited to 20 MiB, decoded image dimensions must match the project metadata, and annotation identities must be unique. The localhost server serves only the two named regular report files.
 
 <!-- render-live-url:https://pcb-component-finder.onrender.com -->
 
